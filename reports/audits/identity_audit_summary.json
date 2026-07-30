@@ -1,0 +1,16 @@
+{
+  "train_shape": [
+    144233,
+    41
+  ],
+  "test_shape": [
+    141907,
+    41
+  ],
+  "schemas_equal_after_normalization": true,
+  "train_transaction_id_unique": true,
+  "test_transaction_id_unique": true,
+  "transaction_id_overlap": 0,
+  "train_exact_duplicate_rows": 0,
+  "test_exact_duplicate_rows": 0
+}

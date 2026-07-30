@@ -1,0 +1,19 @@
+{
+  "files": [
+    {
+      "file": "SentinelPay.rar",
+      "bytes": 67021064,
+      "sha256": "dec9fa21dea11b6e7919ccdb4b30737608bd728a6b980015a569a729c8a3b28a"
+    },
+    {
+      "file": "test_identity.csv",
+      "bytes": 25797161,
+      "sha256": "3e5978cb13ca5e72f52babc4349ae0125e14b87ca8bfabe952ab67bb4ff1e10b"
+    },
+    {
+      "file": "train_identity.csv",
+      "bytes": 26529680,
+      "sha256": "b63c725d8377be90a995268d97f347c17d456b95db45807adcf9f59cd603c37c"
+    }
+  ]
+}

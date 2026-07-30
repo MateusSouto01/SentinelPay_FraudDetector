@@ -1,0 +1,20 @@
+[
+  {
+    "file": "train_identity.csv",
+    "rows": 144233,
+    "columns": 41,
+    "schema_valid": true,
+    "transaction_id_nulls": 0,
+    "transaction_id_duplicates": 0,
+    "exact_duplicate_rows": 0
+  },
+  {
+    "file": "test_identity.csv",
+    "rows": 141907,
+    "columns": 41,
+    "schema_valid": true,
+    "transaction_id_nulls": 0,
+    "transaction_id_duplicates": 0,
+    "exact_duplicate_rows": 0
+  }
+]

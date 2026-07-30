@@ -1,0 +1,99 @@
+{
+  "generated_at_utc": "2026-07-23T17:51:02.574838+00:00",
+  "raw_files": {
+    "train_transaction.csv": {
+      "path": "C:\\Users\\Mateus\\Documents\\Projetos\\Sentinel\\sentinelpay-real-time-fraud-detection\\data\\raw\\train_transaction.csv",
+      "size_bytes": 683351067
+    },
+    "train_identity.csv": {
+      "path": "C:\\Users\\Mateus\\Documents\\Projetos\\Sentinel\\sentinelpay-real-time-fraud-detection\\data\\raw\\train_identity.csv",
+      "size_bytes": 26529680
+    },
+    "test_transaction.csv": {
+      "path": "C:\\Users\\Mateus\\Documents\\Projetos\\Sentinel\\sentinelpay-real-time-fraud-detection\\data\\raw\\test_transaction.csv",
+      "size_bytes": 613194934
+    },
+    "test_identity.csv": {
+      "path": "C:\\Users\\Mateus\\Documents\\Projetos\\Sentinel\\sentinelpay-real-time-fraud-detection\\data\\raw\\test_identity.csv",
+      "size_bytes": 25797161
+    }
+  },
+  "prepared_tables": {
+    "train_transaction": {
+      "name": "train_transaction",
+      "path": "data\\interim\\train_transaction.parquet",
+      "rows": 590540,
+      "columns": 394,
+      "unique_transaction_ids": 590540,
+      "null_transaction_ids": 0,
+      "duplicate_transaction_ids": 0,
+      "size_bytes": 55076667
+    },
+    "train_identity": {
+      "name": "train_identity",
+      "path": "data\\interim\\train_identity.parquet",
+      "rows": 144233,
+      "columns": 41,
+      "unique_transaction_ids": 144233,
+      "null_transaction_ids": 0,
+      "duplicate_transaction_ids": 0,
+      "size_bytes": 2221972
+    },
+    "test_transaction": {
+      "name": "test_transaction",
+      "path": "data\\interim\\test_transaction.parquet",
+      "rows": 506691,
+      "columns": 393,
+      "unique_transaction_ids": 506691,
+      "null_transaction_ids": 0,
+      "duplicate_transaction_ids": 0,
+      "size_bytes": 47993039
+    },
+    "test_identity": {
+      "name": "test_identity",
+      "path": "data\\interim\\test_identity.parquet",
+      "rows": 141907,
+      "columns": 41,
+      "unique_transaction_ids": 141907,
+      "null_transaction_ids": 0,
+      "duplicate_transaction_ids": 0,
+      "size_bytes": 2176756
+    },
+    "train_joined": {
+      "name": "train_joined",
+      "path": "data\\interim\\train_joined.parquet",
+      "rows": 590540,
+      "columns": 435,
+      "unique_transaction_ids": 590540,
+      "null_transaction_ids": 0,
+      "duplicate_transaction_ids": 0,
+      "size_bytes": 45396497
+    },
+    "test_joined": {
+      "name": "test_joined",
+      "path": "data\\interim\\test_joined.parquet",
+      "rows": 506691,
+      "columns": 434,
+      "unique_transaction_ids": 506691,
+      "null_transaction_ids": 0,
+      "duplicate_transaction_ids": 0,
+      "size_bytes": 40096652
+    }
+  },
+  "train_target": {
+    "fraud_rows": 20663,
+    "legitimate_rows": 569877,
+    "fraud_rate": 0.03499000914417313
+  },
+  "train_ranges": {
+    "transaction_dt_min": 86400,
+    "transaction_dt_max": 15811131,
+    "transaction_amount_min": 0.251,
+    "transaction_amount_max": 31937.391
+  },
+  "train_identity_coverage": {
+    "with_identity_rows": 144233,
+    "without_identity_rows": 446307,
+    "coverage_rate": 0.2442391709283029
+  }
+}

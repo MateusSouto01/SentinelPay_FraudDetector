@@ -1,0 +1,64 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment and secrets
+.env
+*.pem
+*.key
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Data: never commit the IEEE-CIS dataset
+/data/raw/*
+!/data/raw/.gitkeep
+/data/interim/*
+!/data/interim/.gitkeep
+/data/processed/*
+!/data/processed/.gitkeep
+/data/external/*
+!/data/external/.gitkeep
+*.rar
+*.zip
+
+# Models, reports, runtime files
+/artifacts/models/*
+!/artifacts/models/.gitkeep
+/logs/*
+!/logs/.gitkeep
+/reports/figures/*
+!/reports/figures/.gitkeep
+mlruns/
+*.db
+*.sqlite
+
+# Power BI binaries are local; export screenshots separately
+*.pbix
+*.pbit
+
+# Packaging
+*.egg-info/
+build/
+dist/
+
+# Local analytical samples and compact data snapshots
+/data/samples/*
+!/data/samples/.gitkeep
+/reports/audits/sentinelpay_data_snapshot.zip
+*.duckdb
+*.duckdb.wal
